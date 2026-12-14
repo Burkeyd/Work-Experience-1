@@ -266,10 +266,17 @@ img {
   margin-top: 32px;
 }
 
-.hero-media {
+/* .hero-media {
   width: 600px;
   flex-shrink: 0;
-}
+} */
+.hero-media {
+    width: 600px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
 
 .hero-image {
   width: 100%;
@@ -755,7 +762,67 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 870px) {
+  .site-header--home .nav-links li {
+    font-size: 12px;
+  }
+}
+
+.site-header--home nav[aria-label="Main"]::before { display: none; }
 @media (max-width: 768px) {
+  .site-header--home nav[aria-label="Main"] {
+    position: relative;              /* anchors the dropdown to the burger */
+  }
+
+  /* The burger icon, drawn by CSS */
+  .site-header--home nav[aria-label="Main"]::before {
+    content: "\2630";
+    display: block;
+    padding: 0.25rem 0.6rem;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    color: white;
+  }
+
+  /* Links collapsed into the dropdown */
+  .site-header--home .nav-links {
+    display: none;
+    position: absolute;    
+    top: 0%;
+    right: 0%;
+    z-index: 100;
+    min-width: 120px;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    /* padding: 0.5rem 1rem 1rem; */
+    padding: 0;
+    background: #222;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+  }
+   
+  .site-header--home .nav-links a { display: block; font-size: 16px;}
+  .site-header--home .nav-links .btn { text-align: center; margin-top: 0.5rem; }
+
+  /* Open on hover (desktop/touch tap) or when a link has keyboard focus */
+  .site-header--home nav[aria-label="Main"]:hover .nav-links,
+  .site-header--home nav[aria-label="Main"]:focus-within .nav-links {
+    display: flex;
+  }
+}
+
+@media (max-width: 768px) {  
+  .hero-inner {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .playbook-grid {
+    display: flex;
+    flex-direction: column;
+  }
+  
   h1 {
     font-size: 40px;
   }
@@ -797,6 +864,10 @@ img {
     font-size: 34px;
   }
 
+  .logo {
+    font-size: 16px;
+  }
+
   .card-grid {
     grid-template-columns: 1fr;
   }
@@ -807,5 +878,11 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-header--home .nav-links {
+    top: 68%;
   }
 }
