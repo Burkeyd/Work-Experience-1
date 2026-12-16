@@ -1,15 +1,15 @@
 /* Calico Media marketing site */
 
 @font-face {
-  font-family: 'Inter';
-  src: url('../fonts/inter-v21-latin-regular.woff2') format('woff2');
+  font-family: "Inter";
+  src: url("../fonts/inter-v21-latin-regular.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Inter';
-  src: url('../fonts/inter-v21-latin-700.woff2') format('woff2');
+  font-family: "Inter";
+  src: url("../fonts/inter-v21-latin-700.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
@@ -45,7 +45,12 @@ html {
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
   font-weight: 400;
   font-size: 17px;
   line-height: 1.6;
@@ -182,7 +187,13 @@ img {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--orange) 0%, var(--orange) 50%, var(--ink) 50%, var(--ink) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--orange) 0%,
+    var(--orange) 50%,
+    var(--ink) 50%,
+    var(--ink) 100%
+  );
 }
 
 .nav-links {
@@ -201,7 +212,7 @@ img {
 }
 
 .nav-links a:hover,
-.nav-links a[aria-current='page'] {
+.nav-links a[aria-current="page"] {
   color: var(--orange-dark);
 }
 
@@ -216,7 +227,13 @@ img {
 }
 
 .site-header--home .logo-mark {
-  background: linear-gradient(135deg, var(--orange) 0%, var(--orange) 50%, var(--white) 50%, var(--white) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--orange) 0%,
+    var(--orange) 50%,
+    var(--white) 50%,
+    var(--white) 100%
+  );
 }
 
 .site-header--home .container {
@@ -285,12 +302,11 @@ img {
   flex-shrink: 0;
 } */
 .hero-media {
-    width: 600px;
-    max-width: 100%;
-    height: auto;
-    display: block;
-  }
-
+  width: 600px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
 
 .hero-image {
   width: 100%;
@@ -369,7 +385,7 @@ img {
 }
 
 .check-list li::before {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   top: 6px;
@@ -489,7 +505,7 @@ img {
 }
 
 .icon-dot::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 13px;
   border-radius: 50%;
@@ -783,10 +799,12 @@ img {
   }
 }
 
-.site-header--home nav[aria-label="Main"]::before { display: none; }
+.site-header--home nav[aria-label="Main"]::before {
+  display: none;
+}
 @media (max-width: 768px) {
   .site-header--home nav[aria-label="Main"] {
-    position: relative;              /* anchors the dropdown to the burger */
+    position: relative; /* anchors the dropdown to the burger */
   }
 
   /* The burger icon, drawn by CSS */
@@ -803,7 +821,7 @@ img {
   /* Links collapsed into the dropdown */
   .site-header--home .nav-links {
     display: none;
-    position: absolute;    
+    position: absolute;
     top: 0%;
     right: 0%;
     z-index: 100;
@@ -816,9 +834,15 @@ img {
     background: #222;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
   }
-   
-  .site-header--home .nav-links a { display: block; font-size: 16px;}
-  .site-header--home .nav-links .btn { text-align: center; margin-top: 0.5rem; }
+
+  .site-header--home .nav-links a {
+    display: block;
+    font-size: 16px;
+  }
+  .site-header--home .nav-links .btn {
+    text-align: center;
+    margin-top: 0.5rem;
+  }
 
   /* Open on hover (desktop/touch tap) or when a link has keyboard focus */
   .site-header--home nav[aria-label="Main"]:hover .nav-links,
@@ -827,7 +851,7 @@ img {
   }
 }
 
-@media (max-width: 768px) {  
+@media (max-width: 768px) {
   .hero-inner {
     display: flex;
     flex-direction: column-reverse;
@@ -837,7 +861,7 @@ img {
     display: flex;
     flex-direction: column;
   } */
-  
+
   h1 {
     font-size: 40px;
   }
