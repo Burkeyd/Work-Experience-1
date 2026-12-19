@@ -10,6 +10,7 @@ form.addEventListener('submit', async (event) => {
   statusEl.className = 'form-status';
 
   const data = Object.fromEntries(new FormData(form));
+  data.elapsed = Math.round(performance.now());   // ms since page load
 
   try {
     const response = await fetch('/contact', {
@@ -17,7 +18,13 @@ form.addEventListener('submit', async (event) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data),
     });
-    const result = await response.json();
+    // const result = await response.json();
+    let result;
+    try {
+      result = await response.json();
+    } catch {
+      throw new Error('The server sent an unexpected response. Please email hello@calicomedia.co instead.');
+    }
 
     if (!result.ok) {
       throw new Error(result.error || 'Something went wrong.');
